@@ -18,3 +18,5 @@ Setup Ubunte 16.04 [Python,Jupyter]
 8.pip install networkx==1.11
 
 9.conda install pandas-gbq -c conda-forge
+
+10.jupyter notebook --no-browser
