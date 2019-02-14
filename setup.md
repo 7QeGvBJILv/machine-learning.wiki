@@ -6,3 +6,9 @@ Setup Ubunte 16.04
  vim ~/.bash_profile
  追加： export PATH=/home/******/anaconda3/bin:$PATH
 4.python –version
+
+5.sudo apt-get install zip unzip
+6.pip install lightgbm
+7.pip install hyperopt
+8.pip install networkx==1.11
+9.conda install pandas-gbq -c conda-forge
