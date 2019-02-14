@@ -20,3 +20,11 @@ Setup Ubunte 16.04 [Python,Jupyter]
 9.conda install pandas-gbq -c conda-forge
 
 10.jupyter notebook --no-browser
+
+11.gcloud compute --project "project name" ssh --zone "zone name" "instance name"  --ssh-flag "-L port:localhost:port"
+
+12.
+
+CPUとメモリ使用状況をモニタリング
+インストール：sudo apt-get install dstat
+監視：dstat -lm
