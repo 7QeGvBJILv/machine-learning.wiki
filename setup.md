@@ -32,4 +32,4 @@ CPUとメモリ使用状況をモニタリング
 13. change user
  sudo su - user_name
 
-14. backend running  nohup **** &
+14. backend running : nohup **** &
