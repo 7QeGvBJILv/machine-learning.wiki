@@ -28,3 +28,6 @@ Setup Ubunte 16.04 [Python,Jupyter]
 CPUとメモリ使用状況をモニタリング
 インストール：sudo apt-get install dstat
 監視：dstat -lm
+
+13. change user
+ sudo su - user_name
