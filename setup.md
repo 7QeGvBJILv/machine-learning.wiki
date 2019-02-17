@@ -23,11 +23,9 @@ Setup Ubunte 16.04 [Python,Jupyter]
 
 11.gcloud compute --project "project name" ssh --zone "zone name" "instance name"  --ssh-flag "-L port:localhost:port"
 
-12.
-
-CPUとメモリ使用状況をモニタリング
-インストール：sudo apt-get install dstat
-監視：dstat -lm
+12.CPUとメモリ使用状況をモニタリング<br>
+ インストール：sudo apt-get install dstat<br>
+ 監視：dstat -lm
 
 13. change user
  sudo su - user_name
