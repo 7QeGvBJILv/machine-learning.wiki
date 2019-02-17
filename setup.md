@@ -5,7 +5,7 @@ Setup Ubunte 16.04 [Python,Jupyter]
 
 2.bash ./Anacon*****.sh
 
-3.vim ~/.bash_profile
+3.vim ~/.bash_profile<br>
  追加： export PATH=/home/******/anaconda3/bin:$PATH
 4.python –version
 
@@ -35,5 +35,5 @@ CPUとメモリ使用状況をモニタリング
 14. backend running : nohup **** &
 
 15. Kaggle API:
-    pip install kaggle
+    pip install kaggle<br>
     http://www.currypurin.com/entry/2018/kaggle-api
