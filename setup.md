@@ -33,3 +33,7 @@ CPUとメモリ使用状況をモニタリング
  sudo su - user_name
 
 14. backend running : nohup **** &
+
+15. Kaggle API:
+    pip install kaggle
+    http://www.currypurin.com/entry/2018/kaggle-api
