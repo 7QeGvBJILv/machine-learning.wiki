@@ -11,7 +11,8 @@ Setup Ubunte 16.04 [Python,Jupyter]
 
 5.sudo apt-get install zip unzip
 
-6.pip install lightgbm
+6.pip install lightgbm<br>
+  pip install xgboost<br>
 
 7.pip install hyperopt
 
