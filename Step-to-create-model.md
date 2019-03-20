@@ -12,3 +12,7 @@ How to learn ML skells:<br>
 https://www.kaggle.com/learn/python<br>
 2.From Coursera<br>
 https://www.coursera.org/learn/machine-learning<br>
+3.EDA<br>
+https://www.codexa.net/basic-exploratory-data-analysis-with-python/<br>
+4.LightGBM<br>
+https://www.codexa.net/lightgbm-beginner/<br>
